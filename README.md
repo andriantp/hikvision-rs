@@ -1,5 +1,9 @@
 # hikvision-isapi
 
+[![Crates.io](https://img.shields.io/crates/v/hikvision-isapi.svg)](https://crates.io/crates/hikvision-isapi)
+[![Docs.rs](https://docs.rs/hikvision-isapi/badge.svg)](https://docs.rs/hikvision-isapi)
+[![License: MIT](https://img.shields.io/crates/l/hikvision-isapi.svg)](LICENSE)
+
 A Rust SDK for interacting with Hikvision cameras through ISAPI (Internet Server Application Programming Interface).
 
 ## Features
