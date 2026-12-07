@@ -3,7 +3,7 @@
 mod common;
 
 use common::{JPEG, MockCamera, PASSWORD, USERNAME, closed_port};
-use hikvision_rs::{AsyncClient, Camera, ClientConfig, HikvisionError, SnapshotOptions};
+use hikvision_isapi::{AsyncClient, Camera, ClientConfig, HikvisionError, SnapshotOptions};
 
 fn client() -> AsyncClient {
     AsyncClient::new(ClientConfig::default()).unwrap()
@@ -101,5 +101,5 @@ async fn test_connection_error_is_http_error() {
 fn test_async_client_is_send_and_sync() {
     fn assert_send_sync<T: Send + Sync>() {}
     assert_send_sync::<AsyncClient>();
-    assert_send_sync::<hikvision_rs::AsyncDevice>();
+    assert_send_sync::<hikvision_isapi::AsyncDevice>();
 }

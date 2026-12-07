@@ -6,14 +6,14 @@ use crate::models::{Camera, DeviceInfo, Preset, Snapshot, SnapshotOptions};
 /// A [`Client`] bound to one [`Camera`].
 ///
 /// ```no_run
-/// use hikvision_rs::{Camera, Client, ClientConfig};
+/// use hikvision_isapi::{Camera, Client, ClientConfig};
 ///
 /// let client = Client::new(ClientConfig::default())?;
 /// let cam = client.device(Camera::new("http://192.168.1.64", "admin", "password"));
 ///
 /// let info = cam.get_device_info()?;
 /// cam.goto_preset(1, 2)?;
-/// # Ok::<(), hikvision_rs::HikvisionError>(())
+/// # Ok::<(), hikvision_isapi::HikvisionError>(())
 /// ```
 #[derive(Clone, Debug)]
 pub struct Device {

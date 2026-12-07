@@ -3,7 +3,7 @@
 mod common;
 
 use common::{JPEG, MockCamera, PASSWORD, USERNAME, closed_port};
-use hikvision_rs::{Camera, Client, ClientConfig, HikvisionError, SnapshotOptions};
+use hikvision_isapi::{Camera, Client, ClientConfig, HikvisionError, SnapshotOptions};
 
 fn client() -> Client {
     Client::new(ClientConfig::default()).unwrap()

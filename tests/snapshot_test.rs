@@ -1,4 +1,4 @@
-use hikvision_rs::SnapshotOptions;
+use hikvision_isapi::SnapshotOptions;
 
 #[test]
 fn test_default_snapshot_options() {

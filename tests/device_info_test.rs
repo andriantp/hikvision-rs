@@ -1,4 +1,4 @@
-use hikvision_rs::DeviceInfo;
+use hikvision_isapi::DeviceInfo;
 
 #[test]
 fn test_device_info_deserialization() {

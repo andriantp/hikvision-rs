@@ -1,9 +1,15 @@
 [package]
-name = "hikvision-rs"
+name = "hikvision-isapi"
 version = "0.1.0"
 edition = "2024"
-description = "Hikvision ISAPI SDK for Rust"
+rust-version = "1.85"
+description = "Blocking and async client for Hikvision cameras via ISAPI (digest auth, PTZ presets, snapshots)"
 license = "MIT"
+repository = "https://github.com/andriantp/hikvision-rs"
+readme = "README.md"
+keywords = ["hikvision", "isapi", "camera", "ptz", "cctv"]
+categories = ["api-bindings", "multimedia::images"]
+exclude = [".env", ".env.*", "!.env.example", ".vscode/", "examples/*.jpg", "examples/*.jpeg", "examples/*.png"]
 
 [dependencies]
 # default-features = false: only rustls is compiled (no native-tls/OpenSSL),

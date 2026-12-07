@@ -1,4 +1,4 @@
-use hikvision_rs::PresetList;
+use hikvision_isapi::PresetList;
 
 #[test]
 fn test_parse_single_preset() {

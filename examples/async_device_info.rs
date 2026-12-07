@@ -1,6 +1,6 @@
 use std::env;
 
-use hikvision_rs::{AsyncClient, Camera, ClientConfig};
+use hikvision_isapi::{AsyncClient, Camera, ClientConfig};
 
 #[tokio::main(flavor = "current_thread")]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {

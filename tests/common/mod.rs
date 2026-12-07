@@ -7,7 +7,7 @@ use std::sync::{Arc, Mutex};
 use std::thread;
 
 use digest_auth::{AuthContext, AuthorizationHeader, HttpMethod};
-use hikvision_rs::Camera;
+use hikvision_isapi::Camera;
 
 pub const USERNAME: &str = "admin";
 pub const PASSWORD: &str = "secret";

@@ -1,7 +1,7 @@
 use std::env;
 use std::fs;
 
-use hikvision_rs::{Camera, Client, ClientConfig, SnapshotOptions};
+use hikvision_isapi::{Camera, Client, ClientConfig, SnapshotOptions};
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let camera = Camera {

@@ -1,4 +1,4 @@
-use hikvision_rs::ClientConfig;
+use hikvision_isapi::ClientConfig;
 use std::time::Duration;
 
 #[test]

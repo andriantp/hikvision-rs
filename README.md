@@ -1,4 +1,4 @@
-# hikvision-rs
+# hikvision-isapi
 
 A Rust SDK for interacting with Hikvision cameras through ISAPI (Internet Server Application Programming Interface).
 
@@ -23,13 +23,13 @@ Add to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-hikvision-rs = { git = "https://github.com/andriantp/hikvision-rs" }
+hikvision-isapi = "0.1"
 ```
 
 ## Usage
 
 ```rust
-use hikvision_rs::{Camera, Client, ClientConfig};
+use hikvision_isapi::{Camera, Client, ClientConfig};
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let client = Client::new(ClientConfig::default())?;
@@ -61,7 +61,7 @@ clones share the connection pool and the digest cache.
 ### Snapshot
 
 ```rust
-use hikvision_rs::SnapshotOptions;
+use hikvision_isapi::SnapshotOptions;
 use std::fs;
 
 let snapshot = cam.get_snapshot(1, SnapshotOptions::default())?;
@@ -75,7 +75,7 @@ Requires Tokio in your application, e.g.
 `tokio = { version = "1", features = ["macros", "rt-multi-thread"] }`.
 
 ```rust
-use hikvision_rs::{AsyncClient, Camera, ClientConfig};
+use hikvision_isapi::{AsyncClient, Camera, ClientConfig};
 
 let client = AsyncClient::new(ClientConfig::default())?;
 let cam = client.device(Camera::new("http://your-camera-address:port", "your-username", "your-password"));
@@ -89,7 +89,7 @@ there); use `AsyncClient`.
 ### HTTPS with a self-signed certificate
 
 ```rust
-use hikvision_rs::ClientConfig;
+use hikvision_isapi::ClientConfig;
 
 let config = ClientConfig {
     accept_invalid_certs: true, // disables certificate verification
